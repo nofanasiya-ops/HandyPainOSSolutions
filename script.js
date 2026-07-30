@@ -1,0 +1,1 @@
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.style.opacity=1;e.target.style.transform="translateY(0)"}}));document.querySelectorAll(".card").forEach(c=>obs.observe(c));

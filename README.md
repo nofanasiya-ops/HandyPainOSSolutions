@@ -1,0 +1,1 @@
+Replace social links and connect the form to FormSubmit or Formspree.
